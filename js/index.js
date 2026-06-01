@@ -16,12 +16,10 @@ const programa = () => {
       //usar la funcion del modulo carrito para agregar producto
       agregarProducto(producto, arrayProductos);
     } else if (opcion === "2") {
-      let nombre = prompt(
-        "Nombre del producto a eliminar:",
-      ).toLocaleLowerCase();
+      let nombre = prompt("Nombre del producto a eliminar:").toLowerCase();
 
       //usamos la funcion de nuestro modulo carrito
-      eliminarProducto();
+      eliminarProducto(nombre, arrayProductos);
     } else if (opcion === "3") {
       //usamos la funcion de nuestro modulo carrito
       vaciarCarrito(arrayProductos);
@@ -37,3 +35,4 @@ const programa = () => {
 };
 
 programa();
+console.log(arrayProductos);
